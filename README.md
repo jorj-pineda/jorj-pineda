@@ -1,4 +1,4 @@
-# Jorge Pineda
+![Jorge Pineda with two sleepy tabby cats](tabby-duo.gif)
 
 I studied computer science and psychology. At Austin College, I had the opportunity to work with the Service Station on two of our annual events, the Tostan Art Auction and Great Day of Service. I also contribute to AutoSubs and develop desktop and web applications.
 
