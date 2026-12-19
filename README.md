@@ -15,10 +15,10 @@ You and a friend draw pixel avatars that walk toward each other as you study and
 
 ### Open source
 
-**[AutoSubs](https://github.com/tmoroney/auto-subs)** ? [20 merged pull requests](https://github.com/tmoroney/auto-subs/pulls?q=is%3Apr+author%3Ajorj-pineda+is%3Amerged)<br>
+**[AutoSubs](https://github.com/tmoroney/auto-subs)** · [20 merged pull requests](https://github.com/tmoroney/auto-subs/pulls?q=is%3Apr+author%3Ajorj-pineda+is%3Amerged)<br>
 I added controls for editing caption timing, changing speakers, and adding or removing captions directly in the subtitle list. I also fixed a bug that erased manual corrections when users reformatted subtitles.
 
-**[T3 Code](https://github.com/pingdotgg/t3code)** ? [Merged fix](https://github.com/pingdotgg/t3code/pull/6270)<br>
+**[T3 Code](https://github.com/pingdotgg/t3code)** · [Merged fix](https://github.com/pingdotgg/t3code/pull/6270)<br>
 I updated the branch picker to turn spaces into hyphens and preview the branch name Git will create.
 
 ### Other work
