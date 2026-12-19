@@ -18,10 +18,10 @@ I created Duodoro for long-distance couples and friends who want to study togeth
 **[AutoSubs](https://github.com/tmoroney/auto-subs)** · [20 merged pull requests](https://github.com/tmoroney/auto-subs/pulls?q=is%3Apr+author%3Ajorj-pineda+is%3Amerged)<br>
 Most of my contributions have focused on making it easier to edit subtitles after transcription. I added the ability to adjust timing, reassign speakers, and add or remove individual captions without regenerating the transcript. I also fixed an issue that caused users to lose their corrections when reformatting subtitles.
 
-**[T3 Code](https://github.com/pingdotgg/t3code)** · [Merged fix](https://github.com/pingdotgg/t3code/pull/6270)<br>
-I updated the branch picker to replace spaces with hyphens and display the resulting branch name before it’s created.
+
 
 ### Other work
-
+- **[T3 Code](https://github.com/pingdotgg/t3code)** · [Merged fix](https://github.com/pingdotgg/t3code/pull/6270)<br>
+    I updated the branch picker to replace spaces with hyphens and display the resulting branch name before it’s created.
 - [Volunteer sign-up counter](https://github.com/jorj-pineda/GoogleFormAutoCounter) — For Great Day of Service, we coordinated volunteer sign-ups across 40+ sites in Texoma. I wrote a script to close each site’s Google Form once it reached capacity.
 - [Agent Harness](https://github.com/jorj-pineda/agent-harness) — A Python tool for running coding tasks with local models, setting time and token limits, and reviewing code changes and test results.
