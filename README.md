@@ -1,5 +1,7 @@
 ![Jorge Pineda with two sleepy tabby cats](tabby-duo.gif)
 
+I'm currently a developer for the City of Lubbock, where my team primarily uses .NET, SQL, Azure, and React.
+
 I studied computer science and psychology. At Austin College, I had the opportunity to work with the Service Station on two of our annual events, the Tostan Art Auction and Great Day of Service. I also contribute to AutoSubs and develop desktop and web applications.
 
 ### Selected projects
