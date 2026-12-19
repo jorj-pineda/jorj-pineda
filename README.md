@@ -1,10 +1,10 @@
 ![Jorge Pineda with two sleepy tabby cats](tabby-duo.gif)
 
-I'm currently a developer for the City of Lubbock, where my team primarily uses .NET, SQL, Azure, and React.
+I'm currently a developer for the City of Lubbock who loves to build. 
 
-I studied computer science and psychology. At Austin College, I had the opportunity to work with the Service Station on two of our annual events, the Tostan Art Auction and Great Day of Service. I also contribute to AutoSubs and develop desktop and web applications.
+I studied computer science and psychology at Austin College where I had the opportunity to work with the Service Station on and make projects that helped with two of our annual events, the Tostan Art Auction and Great Day of Service. I also contribute to AutoSubs and develop desktop and web applications.
 
-### Selected projects
+### Projects
 
 **[Tostan Art Auction](https://github.com/jorj-pineda/auction-webapp)** · Node.js, SQLite<br>
 Each year, the Austin College Service Station hosts an art auction where all proceeds go to Tostan, an NGO that empowers communities in Africa. I developed a website to replace our paper bid sheets and notify participants when they were outbid. We had over 160 attendees and 130+ pieces of art, raising more than $700 for Tostan.
