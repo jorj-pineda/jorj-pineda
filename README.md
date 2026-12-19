@@ -23,5 +23,5 @@ Most of my contributions have focused on making it easier to edit subtitles afte
 ### Other work
 - **[T3 Code](https://github.com/pingdotgg/t3code)** · [Merged fix](https://github.com/pingdotgg/t3code/pull/6270)<br>
     I updated the branch picker to replace spaces with hyphens and display the resulting branch name before it’s created.
-- [Volunteer sign-up counter](https://github.com/jorj-pineda/GoogleFormAutoCounter) — For Great Day of Service, we coordinated volunteer sign-ups across 40+ sites in Texoma. I wrote a script to close each site’s Google Form once it reached capacity.
-- [Agent Harness](https://github.com/jorj-pineda/agent-harness) — A Python tool for running coding tasks with local models, setting time and token limits, and reviewing code changes and test results.
+- [Volunteer sign-up counter](https://github.com/jorj-pineda/GoogleFormAutoCounter) - For Great Day of Service, we coordinated volunteer sign-ups across 40+ sites in Texoma. I wrote a script to close each site’s Google Form once it reached capacity.
+- [Agent Harness](https://github.com/jorj-pineda/agent-harness) - A Python tool for running coding tasks with local models, setting time and token limits, and reviewing code changes and test results.
