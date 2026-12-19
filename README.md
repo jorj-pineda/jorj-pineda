@@ -13,8 +13,15 @@ I built a YouTube Music player for Windows, macOS, and Linux. It draws its own i
 **[Duodoro](https://github.com/jorj-pineda/duodoro)** · TypeScript, Socket.IO · [Try it](https://duodoro.live/)<br>
 You and a friend draw pixel avatars that walk toward each other as you study and meet when it’s time for a break. The server runs the shared timer so you stay in sync even when your laptop clocks disagree.
 
+### Open source
+
+**[AutoSubs](https://github.com/tmoroney/auto-subs)** ? [20 merged pull requests](https://github.com/tmoroney/auto-subs/pulls?q=is%3Apr+author%3Ajorj-pineda+is%3Amerged)<br>
+I added controls for editing caption timing, changing speakers, and adding or removing captions directly in the subtitle list. I also fixed a bug that erased manual corrections when users reformatted subtitles.
+
+**[T3 Code](https://github.com/pingdotgg/t3code)** ? [Merged fix](https://github.com/pingdotgg/t3code/pull/6270)<br>
+I updated the branch picker to turn spaces into hyphens and preview the branch name Git will create.
+
 ### Other work
 
 - [Volunteer sign-up counter](https://github.com/jorj-pineda/GoogleFormAutoCounter) closes each volunteer site’s Google Form when it fills up. Austin College’s Great Day of Service connects students with over 40 sites across Texoma.
 - [Agent Harness](https://github.com/jorj-pineda/agent-harness) lets you give a local model a coding task, set time and token limits, and review its edits and test results.
-- [Brain Anatomy Expo](https://jorj-pineda.github.io/brain-anatomy-expo/) is an interactive guide to the lobes of the brain. I made it for a presentation to the Austin College Board of Trustees.
