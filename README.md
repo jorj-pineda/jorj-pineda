@@ -2,7 +2,7 @@
 
 I'm currently a developer for the City of Lubbock who loves to build. 
 
-I studied computer science and psychology at Austin College where I had the opportunity to work with the Service Station on and make projects that helped with two of our annual events, the Tostan Art Auction and Great Day of Service. I also contribute to AutoSubs and develop desktop and web applications.
+I studied computer science and psychology at Austin College where I had the opportunity to be in the Service Station where I fell in love with building having made projects that helped with two of our annual events, the Tostan Art Auction and Great Day of Service. I also contribute to AutoSubs and develop desktop and web applications.
 
 ### Projects
 
